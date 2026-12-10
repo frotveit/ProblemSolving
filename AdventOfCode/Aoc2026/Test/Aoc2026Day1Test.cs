@@ -24,6 +24,9 @@ public class Aoc2026Day1Test
 		var day1 = new Aoc2026Day1();
 		var result = day1.Process(data);
         result.ShouldBe(186276);
+
+        var result2 = day1.Process(data, false);
+        result2.ShouldBe(193050);
     }
 
 	[TestMethod]
@@ -35,5 +38,8 @@ public class Aoc2026Day1Test
         var day1 = new Aoc2026Day1();
         var result = day1.Process(data);
         result.ShouldBe(122120325);
+
+        var result2 = day1.Process(data, false);
+        result2.ShouldBe(134809948);
     }
 }
