@@ -1,5 +1,4 @@
-﻿using System.Collections.Generic;
-using AdventOfCode.Helpers;
+﻿using AdventOfCode.Helpers;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 namespace AdventOfCode.Test

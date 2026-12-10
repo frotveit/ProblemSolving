@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using AdventOfCode.Helpers;
+﻿using AdventOfCode.Helpers;
 
 namespace AdventOfCode._2017
 {

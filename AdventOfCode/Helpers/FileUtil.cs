@@ -34,6 +34,19 @@ namespace AdventOfCode.Helpers
             string[] lines = Get2018File(filename);
             if (lines.Length > 0) return lines[0];
             return "";
-        }        
+        }
+
+        public static string[] Get2026File(string filename)
+        {
+            string[] lines = File.ReadAllLines(@"../../../Aoc2026/Data/" + filename);
+            return lines;
+        }
+
+        public static string Get2026FileLine(string filename)
+        {
+            string[] lines = Get2026File(filename);
+            if (lines.Length > 0) return lines[0];
+            return "";
+        }
     }
 }

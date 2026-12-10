@@ -1,5 +1,4 @@
-﻿using System.Linq;
-using Microsoft.VisualStudio.TestTools.UnitTesting;
+﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
 using Input = AdventOfCode._2017.AdventOfCode2017Day7.Input;
 using Node = AdventOfCode._2017.AdventOfCode2017Day7.Node;
 

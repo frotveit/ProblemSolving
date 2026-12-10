@@ -1,5 +1,4 @@
-﻿using System.Linq;
-using AdventOfCode.Helpers;
+﻿using AdventOfCode.Helpers;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 namespace AdventOfCode._2017.Test
